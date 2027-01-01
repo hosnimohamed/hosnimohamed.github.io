@@ -1,0 +1,23 @@
+- title_en: "Software effort estimation"
+  title_fr: "Estimation de l’effort logiciel"
+  en: "Predicting the effort a software project needs, with single models and with ensembles that combine several models. This work studies which techniques to combine, how to tune their parameters and which project features to select."
+  fr: "Prédire l’effort nécessaire à un projet logiciel, avec des modèles simples et avec des ensembles qui combinent plusieurs modèles. Ces travaux étudient quelles techniques combiner, comment régler leurs paramètres et quelles caractéristiques de projet retenir."
+  papers: [idri2016slr, hosni2018tuning, hosni2021value]
+
+- title_en: "Machine learning in health"
+  title_fr: "Apprentissage automatique en santé"
+  en: "Classification methods that support the diagnosis of breast cancer, lung cancer and heart disease. This work includes reviews of the literature and experiments on ensembles, feature selection and parameter tuning."
+  fr: "Méthodes de classification qui aident au diagnostic du cancer du sein, du cancer du poumon et des maladies cardiaques. Ces travaux comprennent des revues de la littérature et des expériences sur les ensembles, la sélection de caractéristiques et le réglage des paramètres."
+  papers: [hosni2019breast, hosni2021cardiovascular, hosni2020lung]
+
+- title_en: "Floods and earthquakes"
+  title_fr: "Inondations et séismes"
+  en: "Mapping flood hazard and flood depth in cities with machine learning and deep learning, with a case study in north-east Morocco. Recent work also examines the use of artificial intelligence in seismology."
+  fr: "Cartographier l’aléa et la hauteur des inondations en ville par apprentissage automatique et apprentissage profond, avec une étude de cas dans le nord-est du Maroc. Des travaux récents examinent aussi l’usage de l’intelligence artificielle en sismologie."
+  papers: [elbaida2024review, elbaida2024realtime, dakhouch2026seismology]
+
+- title_en: "Finance and industry"
+  title_fr: "Finance et industrie"
+  en: "Predicting stock price movements, detecting credit card fraud and planning the maintenance of industrial systems with machine learning."
+  fr: "Prédire les mouvements des cours boursiers, détecter la fraude à la carte bancaire et planifier la maintenance des systèmes industriels par apprentissage automatique."
+  papers: [medarhri2022stock, chekira2026combination, benmansour2026maintenance]
